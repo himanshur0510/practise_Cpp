@@ -1,2 +1,2 @@
-# practisec-
+# practicec-
 Trial
